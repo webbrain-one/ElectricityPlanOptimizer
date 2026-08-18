@@ -13,7 +13,7 @@
     "plan_description": "חוסכים למשפחה - תוכנית ישנה",
     "plan_link": "https://cellcom.co.il/production/Private/1/energy3/",
     "days_of_week": [0, 1, 2, 3, 4, 5, 6],
-    "applicable_hours": [14, 15, 16, 17, 18, 19, 20],
+    "applicable_hours": [14, 15, 16, 17, 18, 19],
     "discount": [20],
     "plan_active": "לא"
   },
@@ -22,7 +22,7 @@
     "plan_description": "חוסכים למשפחה",
     "plan_link": "https://cellcom.co.il/production/Private/1/energy3/",
     "days_of_week": [0, 1, 2, 3, 4, 5, 6],
-    "applicable_hours": [14, 15, 16, 17, 18, 19, 20],
+    "applicable_hours": [14, 15, 16, 17, 18, 19],
     "discount": [18],
     "plan_active": "כן"
   },
